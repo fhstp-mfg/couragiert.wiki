@@ -10,4 +10,4 @@ Description:
 _This change allows the administrator or the "Koordinator" role inside the Wordpress Backend, to change the author of a post. Normally in the dropdown of the post, only the administrators are listed. This filter adds all users on the wordpress site in the dropdown menu_
 
 Code:
-![Code](https://drive.google.com/open?id=0B2yQl_rR_VVNOHFyd3J2dXdQOFE)
+![Code](http://img5.fotos-hochladen.net/uploads/unbenanntsrde3inyh4.png)

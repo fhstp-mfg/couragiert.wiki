@@ -2,8 +2,8 @@
 On this page all used and **active** Plugins of the [couragiert.eu](couragiert.eu) website are explained. The are sorted alphabetically and explained in short detail. Furthermore the changes to the Plugins are explained in detail and how to use them or change things by an extra section for each Plugin, where it's necessary.
 
 Active Plugins (_State: 17.05.2017_):
-* Adminimize
-* Annual Archive
+* [Adminimize](#adminimize)
+* [Annual Archive](#annual-archive)
 * BackUpWordPress
 * BackUpWordPress To Google Drive
 * bbPress
@@ -43,4 +43,9 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Adminimize](https://wordpress.org/plugins/adminimize/)
 
-**Changes:** https://github.com/doomsayer2/hello-world/blob/master/RedCross.png
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Annual Archive

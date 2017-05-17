@@ -1,3 +1,5 @@
-**Plugins Explained**
+**Basics**
+
+**Plugins (used -> explained)**
 
 

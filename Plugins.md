@@ -4,13 +4,13 @@ On this page all used and **active** Plugins of the [couragiert.eu](couragiert.e
 Active Plugins (_State: 17.05.2017_):
 * [Adminimize](#adminimize)
 * [Annual Archive](#annual-archive)
-* BackUpWordPress
-* BackUpWordPress To Google Drive
-* bbPress
-* Better Notifications for WordPress
-* Cimy User Extra Fields
-* Collapse-O-Matic
-* Custom User Profile Photo
+* [BackUpWordPress](#backupwordpress)
+* [BackUpWordPress To Google Drive](#backupwordpress-to-google-drive)
+* [bbPress](#bbpress)
+* [Better Notifications for WordPress](#better-notifications-for-wordpress)
+* [Cimy User Extra Fields](#cimy-user-extra-fields)
+* [Collapse-O-Matic](#collapse-o-matic)
+* [Custom User Profile Photo](#custom-user-profile-photo)
 * Display Widgets
 * Duplicator (Not Pro)
 * GD bbPress Attachments
@@ -81,7 +81,47 @@ The following section explains now the plugins listed above in further detail an
 ### bbPress
 **Description:** With the usage of this Plugin one of the main parts of the website or platform ar built, the forum. bbPress is a forum software with a twist from the creators of WordPress. It features a large number of facilities and handy features for the forum creation and implementation in the website. For example shortcodes can be used in order to add a forum or topic within a blog post. The Plugin is cross compatible with most or nearly all themes and allows the creation of forums and subforums and even manage them with moderation.
 
-**Official Page:** [BackUpWordPress To Google Drive](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
+**Official Page:** [bbPress](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Better Notifications for WordPress
+**Description:** Better Notifications for Wordpress is a simple but powerful plugin for beginners to advanced users that allows the customization of email notifications that Wordpress sends using the WYSIWYG editor and shortcodes. All of the default Wordpress email notifications are available to customize as well as lots of new ones. It's even possible to send notifications to individual users, multiple users, all users in a user role, multiple roles, or so on. The Plugin is mainly used in order to message all participants of the "Couragierte Gemeinde" about new events or new blog posts or even edited ones.
+
+**Official Page:** [Better Notifications for WordPress](https://wordpress.org/plugins/bnfw/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Cimy User Extra Fields
+**Description:** One of the limits to current Wordpress sites is the restricted and predefined fields that are available in the registered users profile: it is difficult for example to ask for the acceptance of „Terms and Conditions of Use“ or „Permission to use personal data“. This Plugin allows us to create extra fields in the users profile. For example it's used for the description of the user himself, which is part of the "Couragierte Gemeinde".
+
+**Official Page:** [Cimy User Extra Fields](https://tah.wordpress.org/plugins/cimy-user-extra-fields/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Collapse-O-Matic
+**Description:** The simple but great Plugin Collapse-O-Matic adds an `[expand title="trigger text"]hidden content[/expand]` shortcode that will wrap any content, including other shortcodes, into a lovely jQuery expanding and collapsing div. It's mainly used for visual enhancements on the website and reducing the content a bit.
+
+**Official Page:** [Collapse-O-Matic](https://plugins.twinpictures.de/plugins/collapse-o-matic/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Custom User Profile Photo
+**Description:** A more flexible way to attach and display a photo for a WordPress user profile. Some users may want to use a personal photo which is not sized perfectly for an avatar. This Plugin helps here. With the ability to upload a photo to a user profile via the WordPress Media Uploader or by specifying an external URL to an image, your users and/or authors can have a personalized photo. This plugin adds a custom set of fields to the user profile page which will allow for the use of a custom profile photo.
+
+**Official Page:** [Custom User Profile Photo](https://rhg.wordpress.org/plugins/custom-user-profile-photo/)
 
 **Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 

@@ -1,5 +1,5 @@
 **Basics**
 
-**Plugins (used -> explained)**
+**Plugins**
 
 

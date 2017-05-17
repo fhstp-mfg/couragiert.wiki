@@ -1,5 +1,7 @@
 **Basics**
 
+**Adaptations**
+
 **Plugins**
 
 

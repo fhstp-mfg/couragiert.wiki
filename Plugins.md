@@ -49,3 +49,41 @@ The following section explains now the plugins listed above in further detail an
 <br/>
 
 ### Annual Archive
+**Description:** The Annual Archive widget Plugin extends default Wordpress archive widget to allow daily, weekly, monthly, yearly, postbypost and alpha archives to be displayed. Archives can be displayed in the sidebar using a widget, and even in a post or page by using a shortcode.
+
+**Official Page:** [Annual Archive](https://plugins.twinpictures.de/plugins/annual-archive/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### BackUpWordPress
+**Description:** The Plugin is used in order to save the main page "couragiert.eu" as well as the database and the blog posts during monthly schedules. It comes with a high customization and allows to secure the whole website easily. The backups can be maintained pivotal and even exported. With the next proposed Plugin it gets even easier to save backup the system in regular time stamps.
+
+**Official Page:** [BackUpWordPress](https://bwp.hmn.md/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### BackUpWordPress To Google Drive
+**Description:** This Plugin is an addition to the before mentioned "BackUpWordPress" Plugin and allows the direct storage of the backups to a authenticated google drive account. 
+
+**Official Page:** [BackUpWordPress To Google Drive](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### bbPress
+**Description:** With the usage of this Plugin one of the main parts of the website or platform ar built, the forum. bbPress is a forum software with a twist from the creators of WordPress. It features a large number of facilities and handy features for the forum creation and implementation in the website. For example shortcodes can be used in order to add a forum or topic within a blog post. The Plugin is cross compatible with most or nearly all themes and allows the creation of forums and subforums and even manage them with moderation.
+
+**Official Page:** [BackUpWordPress To Google Drive](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
+
+**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>

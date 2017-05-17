@@ -36,3 +36,11 @@ Active Plugins (_State: 17.05.2017_):
 ***
 
 ## Plugins explained
+The following section explains now the plugins listed above in further detail and provides detailed explenation if necessary. For example if one Plugin was changed and therfore can't be updated that easily or if a Plugin needs a specific configuration.
+
+### Adminimize
+**Description:** This powerful and free Plugin allows the customization of the administrative interface of a Wordpress site. It's used to customize the administrative view for each role in the project "Couragierte Gemeinde". With the Plugin specific user roles can access only the parts of the admin interface they are allowed to see. This is mainly used for security and usability enhancement, as not every role needs to have every option in the backend.
+
+**Official Page:** [Adminimize](https://wordpress.org/plugins/adminimize/)
+
+**Changes:** https://github.com/doomsayer2/hello-world/blob/master/RedCross.png

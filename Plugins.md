@@ -43,7 +43,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Adminimize](https://wordpress.org/plugins/adminimize/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -53,7 +53,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Annual Archive](https://plugins.twinpictures.de/plugins/annual-archive/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -63,7 +63,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [BackUpWordPress](https://bwp.hmn.md/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -73,7 +73,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [BackUpWordPress To Google Drive](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -83,7 +83,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [bbPress](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -93,7 +93,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Better Notifications for WordPress](https://wordpress.org/plugins/bnfw/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -103,7 +103,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Cimy User Extra Fields](https://tah.wordpress.org/plugins/cimy-user-extra-fields/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -113,7 +113,7 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Collapse-O-Matic](https://plugins.twinpictures.de/plugins/collapse-o-matic/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
@@ -123,7 +123,58 @@ The following section explains now the plugins listed above in further detail an
 
 **Official Page:** [Custom User Profile Photo](https://rhg.wordpress.org/plugins/custom-user-profile-photo/)
 
-**Changes:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
+
+### Display Widgets
+**Description:** With this Plugin it's possible to change the sidebar content for different pages, categories, custom taxonomies, and WPML languages. Avoid creating multiple sidebars and duplicating widgets by adding check boxes to each widget in the adminpanel which will either show or hide the widgets on every site page. It's mainly used to control the visible widgets in the forum section or different parts of the website. As there is no need for a annual archive widget in the forum section of the page, it can be easily disabled by using this Plugin.
+
+**Official Page:** [Display Widgets](http://strategy11.com/display-widgets/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Duplicator 
+**Description:** Duplicator gives us the ability to migrate, copy, move or clone a site from one location to another and also serves as a simple backup utility. It's the main Plugin for mirgrating to the new server and also for updating the other subdomains of the "Couragierte Gemeinde" as it is a good one klick solution that produces an archive and an installer, which can be placed on the new server and executed there. All databases are also migrated as well as all permalinks are redirected to the new domain or adapted. A fantastic Plugin for migration and backups of a website as it's easy to use and powerful even without the professional version.
+
+**Official Page:** [Duplicator](https://tah.wordpress.org/plugins/duplicator/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### GD bbPress Attachments
+**Description:** This Plugin enables attachments for forum topics and replies which handled through Wordpress media library. It's possible to control file sizes and limit the number of files users can attach for each topic and reply. It's main purpose is to enhance the functionality of the forum further in order to allow members of the "Couragierte Gemeinde" an easier integration of their media in replies or forum topics.
+
+**Official Page:** [GD bbPress Attachments](https://plugins.dev4press.com/gd-bbpress-toolbox/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Menu Icons
+**Description:** Using this Plugin it's possible to add icons to the menu and in conjunction with the next proposed Plugin it's possible to add the social media icons on the menu bar. The icons are highly customizable and the menu is adapted slightly by using a custom CSS.
+
+**Official Page:** [Menu Icons](https://frp.wordpress.org/plugins/menu-icons/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Menu Social Icons
+**Description:** With this Plugin the social links that are used in the website are changed to the appropriate fontawesome icons. There is no special configuration necessary as the icons will automatically appear if the respective social media link is written.
+
+**Official Page:** [Menu Social Icons](https://de.wordpress.org/plugins/menu-social-icons/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+

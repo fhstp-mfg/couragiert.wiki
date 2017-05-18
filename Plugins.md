@@ -18,7 +18,7 @@ Active Plugins (_State: 17.05.2017_):
 * [Menu Social Icons](#menu-social-icons)
 * [Nav Menu Roles](#nav-menu-roles)
 * [Nextend Facebook Connect](#nextend-facebook-connect)
-* [NextScripts: Social Network Auto-Poster](#nextscripts:-social-network-auto-poster)
+* [NextScripts: Social Network Auto-Poster](#nextscripts-social-network-auto-poster)
 * Post Date Time Change
 * Press Permit Core
 * Simple Link List Widget
@@ -202,6 +202,106 @@ The following section explains now the plugins listed above in further detail an
 **Description:** Another handy and very useful Plugin which is used for the website of the "Couragierte Gemeinde". This Plugin allows us to automatically publish each blog post to a registered facebook group. After the Plugin is configured, each blog post is automatically posted to the group with a specific headline and a thumbnail image if available. The free version only allows one registered account.
 
 **Official Page:** [NextScripts: Social Network Auto-Poster](https://srd.wordpress.org/plugins/social-networks-auto-poster-facebook-twitter-g/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Post Date Time Change
+**Description:** Simple and small Plugin that allows the change of date and time from a post or even from media and pages. This is helpful in order to enter posts or blog entries from the past.
+
+**Official Page:** [Post Date Time Change](https://wordpress.org/plugins/post-date-time-change/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Press Permit Core
+**Description:** Press Permit is an advanced content permissions system. It is derived from Role Scoper, but with extensive improvements in versatility, performance and user-friendliness. The Plugin helps us create different roles and viewing access for forum entries or blog posts as the members of the "Couragierte Gemeinde" are seperated into different groups and rights.
+
+**Official Page:** [Press Permit Core](http://presspermit.com/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Simple Link List Widget
+**Description:** Simple Plugin for enabling ordered or unordered lists as sidebar widgets for the website. The Plugin is used for the links in the sidebar of the main page for example.
+
+**Official Page:** [Simple Link List Widget](https://de.wordpress.org/plugins/simple-link-list-widget/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### SlickNav Mobile Menu
+**Description:** With this Plugin the mobile menu of the website is created. It offers a great responsive and simple mobile menu, that is highly customizable and even includes submenus. Once the website is viewed mobile, the menu changes to the mobile version.
+
+**Official Page:** [SlickNav Mobile Menu](https://rup.wordpress.org/plugins/slicknav-mobile-menu/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Theme My Login
+**Description:** This Plugin themes the Wordpress login, registration and forgot password pages according to the current theme. It creates a page to use in place of wp-login.php, using a page template from the current used theme. Also included is a widget for sidebar login. The Plugin was slightly adapted to fit our needs.
+
+**Official Page:** [Theme My Login](https://www.jfarthing.com/blog/2010/05/20/theme-my-login-reaches-100000-downloads/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### TinyMCE Advanced
+**Description:** This Plugin lets us add, remove and arrange the buttons that are shown on the Visual Editor toolbar. We are able to configure up to four rows of buttons including Font Sizes, Font Family, text and background colors, tables, etc. It includes 15 plugins for TinyMCE that are automatically enabled or disabled depending on the buttons chosen. In addition this plugin adds some commonly used options as keeping the paragraph tags in the Text editor and importing the CSS classes from the theme’s editor-style.css.
+
+**Official Page:** [TinyMCE Advanced](http://www.laptoptips.ca/projects/tinymce-advanced/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### User Login History
+**Description:** This Plugin is mainly used for statistical purpose as it allows us to track the login history of the users to the website. The history is showed in tabular form with a variety of paramters and can be exported too.
+
+**Official Page:** [User Login History](https://de.wordpress.org/plugins/user-login-history/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### User Role Editor
+**Description:** Another necessary Plugin for the "Couragierte Gemeinde" as some users or participants of the program need to have other rights then others. With the Plugin it's easily possible to switch user roles and assign new ones to the users. It offers a high variation possibility and is easy to understand and use.
+
+**Official Page:** [User Role Editor](https://www.role-editor.com/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Who's Online
+**Description:** This Plugin adds a fully functional sidebar widget to show who is currently online and was online in the past hours or days. It's customizable and adds more information for the members of the "Couragierte Gemeinde".
+
+**Official Page:** [Who's Online](https://wordpress.org/plugins/wp-whos-online/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### WP Statistics
+**Description:** A comprehensive plugin for the Wordpress visitor statistics and used for the "Couragierte Gemeinde" in order to review the whole project and process. The Plugin tracks statistics for the Wordpress site without depending on external services and uses arrogate data whenever possible to respect the users privacy. On screen statistics presented as graphs are easily viewed through the Wordpress admin interface.
+
+**Official Page:** [WP Statistics](https://wp-statistics.com/)
 
 **Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 

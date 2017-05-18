@@ -178,3 +178,32 @@ The following section explains now the plugins listed above in further detail an
 [<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
 <br/>
 
+### Nav Menu Roles
+**Description:** With this Plugin it's possible to hide custom menu items based on user roles. So for example if we have a link in the menu that we only want to show to logged in users, certain types of users, or even only to logged out users, this Plugin is helpful. It's main purpose on the website is to hide certain menu points from not logged in users. So for example the "Intern" area of the website.
+
+**Official Page:** [Nav Menu Roles](https://www.kathyisawesome.com/nav-menu-roles/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### Nextend Facebook Connect
+**Description:** Using this Plugin we are able to connect our website to the offical facebook group of the "Couragierte Gemeinde" project. This powerful but small Plugin enables users to login and even register (disabled in this version of the Plugin) on the website by using their facebook accounts, if they have connected them before to their profile. A small button is shown on the login page which allows the user to login with facebook if they have an account connected. The Plugin was changed or slightly adapted in order to remove the register functionality which is not necessary for our needs.
+
+**Official Page:** [Nextend Facebook Connect](https://srd.wordpress.org/plugins/nextend-facebook-connect/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### NextScripts: Social Network Auto-Poster
+**Description:** Another handy and very useful Plugin which is used for the website of the "Couragierte Gemeinde". This Plugin allows us to automatically publish each blog post to a registered facebook group. After the Plugin is configured, each blog post is automatically posted to the group with a specific headline and a thumbnail image if available. The free version only allows one registered account.
+
+**Official Page:** [NextScripts: Social Network Auto-Poster](https://srd.wordpress.org/plugins/social-networks-auto-poster-facebook-twitter-g/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>

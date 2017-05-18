@@ -1,7 +1,7 @@
 ## Information
 On this page all used and **active** Plugins of the [couragiert.eu](couragiert.eu) website are explained. The are sorted alphabetically and explained in short detail. Furthermore the changes to the Plugins are explained in detail and how to use them or change things by an extra section for each Plugin, where it's necessary.
 
-Active Plugins (_State: 17.05.2017_):
+Active Plugins (_State: 18.05.2017_):
 * [Adminimize](#adminimize)
 * [Annual Archive](#annual-archive)
 * [BackUpWordPress](#backupwordpress)

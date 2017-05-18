@@ -19,19 +19,19 @@ Active Plugins (_State: 17.05.2017_):
 * [Nav Menu Roles](#nav-menu-roles)
 * [Nextend Facebook Connect](#nextend-facebook-connect)
 * [NextScripts: Social Network Auto-Poster](#nextscripts-social-network-auto-poster)
-* Post Date Time Change
-* Press Permit Core
-* Simple Link List Widget
-* SlickNav Mobile Menu
-* Theme My Login
-* TinyMCE Advanced
-* User Login History
-* User Role Editor
-* Who's Online
-* WP Statistics
-* WP-Polls
-* WP-PostViews
-* WPDBSpringClean
+* [Post Date Time Change](#post-date-time-change)
+* [Press Permit Core](#press-permit-core)
+* [Simple Link List Widget](#simple-link-list-widget)
+* [SlickNav Mobile Menu](#slicknav-mobile-menu)
+* [Theme My Login](#theme-my-login)
+* [TinyMCE Advanced](#tinymce-advanced)
+* [User Login History](#user-login-history)
+* [User Role Editor](#user-role-editor)
+* [Who's Online](#whos-online)
+* [WP Statistics](#wp-statistics)
+* [WP-Polls](#wp-polls)
+* [WP-PostViews](#wp-postviews)
+* [WPDBSpringClean](#wpdbspringclean)
 
 ***
 
@@ -302,6 +302,36 @@ The following section explains now the plugins listed above in further detail an
 **Description:** A comprehensive plugin for the Wordpress visitor statistics and used for the "Couragierte Gemeinde" in order to review the whole project and process. The Plugin tracks statistics for the Wordpress site without depending on external services and uses arrogate data whenever possible to respect the users privacy. On screen statistics presented as graphs are easily viewed through the Wordpress admin interface.
 
 **Official Page:** [WP Statistics](https://wp-statistics.com/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### WP-Polls
+**Description:** Again this Plugin is one key part of the website as it's used for polls in the forum are or in blog posts or generally on the website of the "Couragierte Gemeinde". It offers high customization and answer storage and easy implementation of polls into other widgets or blog pots by using shortcodes.
+
+**Official Page:** [WP-Polls](https://srd.wordpress.org/plugins/wp-polls/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### WP-PostViews
+**Description:** Just another statistics Plugin which is mainly used to display how many users have viewed a post and how good in general the acceptance of the post was according to this.
+
+**Official Page:** [WP-PostViews](https://srd.wordpress.org/plugins/wp-postviews/)
+
+**Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
+
+[<img align="right" src="https://github.com/doomsayer2/hello-world/blob/master/back-to-top.png" width="50px">](#information)
+<br/>
+
+### WPDBSpringClean
+**Description:** Massive tool or Plugin that removes other unnecessary and unwanted Plugins and cleans the page and code generally.
+
+**Official Page:** [WPDBSpringClean](http://wpsolutions-hq.com/wpdbspringclean/)
 
 **Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 

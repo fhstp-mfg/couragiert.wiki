@@ -11,14 +11,14 @@ Active Plugins (_State: 17.05.2017_):
 * [Cimy User Extra Fields](#cimy-user-extra-fields)
 * [Collapse-O-Matic](#collapse-o-matic)
 * [Custom User Profile Photo](#custom-user-profile-photo)
-* Display Widgets
-* Duplicator (Not Pro)
-* GD bbPress Attachments
-* Menu Icons
-* Menu Social Icons
-* Nav Menu Roles
-* Nextend Facebook Connect
-* NextScripts: Social Network Auto-Poster
+* [Display Widgets](#display-widgets)
+* [Duplicator](#duplicator) (Not Pro)
+* [GD bbPress Attachments](#gd-bbpress-attachments)
+* [Menu Icons](#menu-icons)
+* [Menu Social Icons](#menu-social-icons)
+* [Nav Menu Roles](#nav-menu-roles)
+* [Nextend Facebook Connect](#nextend-facebook-connect)
+* [NextScripts: Social Network Auto-Poster](#nextscripts:-social-network-auto-poster)
 * Post Date Time Change
 * Press Permit Core
 * Simple Link List Widget

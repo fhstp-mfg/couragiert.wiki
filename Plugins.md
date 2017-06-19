@@ -81,7 +81,7 @@ The following section explains now the plugins listed above in further detail an
 ### bbPress
 **Description:** With the usage of this Plugin one of the main parts of the website or platform ar built, the forum. bbPress is a forum software with a twist from the creators of WordPress. It features a large number of facilities and handy features for the forum creation and implementation in the website. For example shortcodes can be used in order to add a forum or topic within a blog post. The Plugin is cross compatible with most or nearly all themes and allows the creation of forums and subforums and even manage them with moderation.
 
-**Official Page:** [bbPress](https://bwp.hmn.md/downloads/backupwordpress-to-google-drive/)
+**Official Page:** [bbPress](https://bbpress.org/)
 
 **Changes/Explanation:** <img src="https://github.com/doomsayer2/hello-world/blob/master/RedCross.png" width="15px">
 
